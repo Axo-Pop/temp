@@ -1,6 +1,6 @@
 -- Created by Moonlord_A, for hidden_devs and RoDevs scripting application
 -- Test game: https://www.roblox.com/games/129784200008761/TEMP
--- Server video showcase: https://youtu.be/3CKn1VM-h08
+-- Server video showcase: https://youtu.be/PwmTqF1ZY7k
 
 --- SETUP ---
 local LaserCuttingService = {}
