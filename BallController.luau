@@ -1,7 +1,7 @@
 --!strict
 -- Created by Moonlord_A
 -- Test game: https://www.roblox.com/games/129784200008761/TEMP
--- Client video showcase: https://youtu.be/isBRFugR7MA
+-- Client video showcase: https://youtu.be/TfY749r0uu0
 
 --============================================================
 -- SETUP
